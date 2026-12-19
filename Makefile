@@ -15,7 +15,7 @@ GPU_MAXRREG ?= 80
 
 OBJDIR    = obj
 
-INCS      = -I$(CUDA)/include -I. -Icore -Imemory -Istorage -Imath -Imath/cpu -Imath/gpu -Icompat
+INCS      = -I$(CUDA)/include -I. -Icore -Imemory -Istorage -Imath -Imath/cpu -Imath/gpu
 
 CXXFLAGS  = -std=c++23 -m64 -march=native -mtune=native -msse4.2 -mavx2 \
             -ffast-math -funroll-loops -fomit-frame-pointer \
